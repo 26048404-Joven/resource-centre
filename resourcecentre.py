@@ -121,6 +121,8 @@ def go():
             print("1. Digital Camera")
             print("2. Laptop")
             t = int(input("Enter option to select item type >"))
+            print("Cameras available:", count_available(c)) 
+            print("Laptops available:", count_available(l))
             if t == 1:
                 tag = input("Enter asset tag >")
                 for i in c:
